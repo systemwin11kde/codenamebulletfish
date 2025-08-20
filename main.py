@@ -1,10 +1,11 @@
 import time
 import sys
+from socket import gethostname
 
 print("Welcome to ???? OS!!!")
 print("Codename Bulletfish 25.09 Build 3\nCanary Test.\n")
 while True:
-    _command = input("user$testdevice>")
+    _command = input("user$%s>"%gethostname())
     if _command == "time":
         print(time.strftime("%H:%M:%S"))
     
